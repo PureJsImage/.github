@@ -9,8 +9,9 @@
   </a>
   <p><strong>Image processing in&nbsp;Node.js&nbsp;and&nbsp;browsers</strong><br>TypeScript · Zero runtime dependencies</p>
   <p>
-    <a href="https://purejsimage.com/demo/"><strong>Try the demo</strong></a> ·
+    <a href="https://purejsimage.com/demo/"><strong>Demo</strong></a> ·
     <a href="https://purejsimage.com/docs/">Docs</a> ·
+    <a href="https://purejsimage.com/docs/agents/">AI guide</a> ·
     <a href="https://purejsimage.com/codecs/">Formats</a> ·
     <a href="https://www.npmjs.com/package/purejsimage">npm</a>
   </p>

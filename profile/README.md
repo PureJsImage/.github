@@ -7,10 +7,10 @@
       <img src="https://purejsimage.com/assets/readme/purejsimage-accent-for-light-1024.gif" width="370" alt="PureJsImage">
     </picture>
   </a>
-  <p><strong>Image processing for Node.js and browsers</strong><br>Written in TypeScript with zero runtime dependencies.</p>
+  <p><strong>Image processing in&nbsp;Node.js&nbsp;and&nbsp;browsers</strong><br>TypeScript · Zero runtime dependencies</p>
   <p>
     <a href="https://purejsimage.com/demo/"><strong>Try the demo</strong></a> ·
-    <a href="https://purejsimage.com/docs/">Documentation</a> ·
+    <a href="https://purejsimage.com/docs/">Docs</a> ·
     <a href="https://purejsimage.com/codecs/">Formats</a> ·
     <a href="https://www.npmjs.com/package/purejsimage">npm</a>
   </p>
@@ -22,13 +22,13 @@ Resize a photo, convert it to WebP, or read a small region of a gigapixel slide.
 
 ### [LabViewer](https://github.com/PureJsImage/PureJsImage-LabViewer)
 
-Measure particles in an electron micrograph with [Materials Workbench](https://lab.purejsimage.com/) or explore aerial imagery with [Atlas](https://geo.purejsimage.com/). Both run in your browser.
+Measure particles in an electron micrograph with [Materials Workbench](https://lab.purejsimage.com/) or explore aerial imagery with [Atlas](https://geo.purejsimage.com/).
 
 ### [Image test corpus](https://github.com/PureJsImage/PureJsImage-corpus)
 
-Test an image reader on [over 600 datasets](https://github.com/PureJsImage/PureJsImage-corpus/blob/main/generated/coverage.md). Compare pixel values, coordinates and units with [independent measurements](https://github.com/PureJsImage/PureJsImage-corpus/blob/main/docs/ORACLES.md#scientific-regions) or [add a test case](https://github.com/PureJsImage/PureJsImage-corpus/blob/main/docs/ADDING_CASES.md).
+Check pixel values and coordinates against [independent measurements](https://github.com/PureJsImage/PureJsImage-corpus/blob/main/docs/ORACLES.md#scientific-regions). [Browse 600+ datasets](https://github.com/PureJsImage/PureJsImage-corpus/blob/main/generated/coverage.md) or [add a case](https://github.com/PureJsImage/PureJsImage-corpus/blob/main/docs/ADDING_CASES.md).
 
-### Explore Hubble images in the FITS viewer
+### Hubble FITS viewer
 
 Switch filters on the Whirlpool Galaxy or change the color map of the Pillars of Creation.
 
@@ -37,4 +37,4 @@ Switch filters on the Whirlpool Galaxy or change the color map of the Pillars of
   <a href="https://purejsimage.com/astronomy/#nebula"><img width="49%" src="https://purejsimage.com/assets/readme/hubble-nebula.jpg" alt="Open the Pillars of Creation in the FITS viewer"></a>
 </p>
 
-<p align="center"><sub>Hubble images cropped and color mapped with PureJsImage · <a href="https://github.com/PureJsImage/PureJsImage/blob/main/benchmark/astronomy/samples/SOURCES.md">NASA and ESA credits and source data</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></sub></p>
+<p align="center"><sub>Images cropped and color mapped with PureJsImage<br><a href="https://github.com/PureJsImage/PureJsImage/blob/main/benchmark/astronomy/samples/SOURCES.md">NASA and ESA credits and data</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></sub></p>
